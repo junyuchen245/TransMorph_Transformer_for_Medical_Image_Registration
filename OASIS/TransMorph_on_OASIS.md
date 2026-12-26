@@ -8,7 +8,7 @@ TransMorph ranked ***1st*** on the validation & **test** set of task03 (***Valid
 - The OASIS dataset in `.pkl` format is provided in this page.
 
 ## [OASIS dataset](https://github.com/adalca/medical-datasets/blob/master/neurite-oasis.md)
-This dataset was made available by [Andrew Hoopes](https://www.nmr.mgh.harvard.edu/user/3935749) and [Adrian V. Dalca](http://www.mit.edu/~adalca/) for the following HyperMorph paper.  
+This dataset was made available by [Andrew Hoopes](https://www.nmr.mgh.harvard.edu/user/3935749) and [Adrian V. Dalca](https://adalca.github.io/) for the following HyperMorph paper.  
 If you use this dataset please cite the following and refer to the [OASIS Data Use Agreement](http://oasis-brains.org/#access).
 
  - [HyperMorph: Amortized Hyperparameter Learning for Image Registration](https://arxiv.org/abs/2101.01035).  
